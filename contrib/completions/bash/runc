@@ -618,6 +618,7 @@ _runc_restore() {
 	local boolean_options="
 	   --help
 	   --tcp-established
+	   --tcp-close
 	   --ext-unix-sk
 	   --shell-job
 	   --file-locks
